@@ -1,0 +1,2 @@
+class PageBaseLayout:
+    pass

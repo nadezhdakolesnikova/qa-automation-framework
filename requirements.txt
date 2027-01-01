@@ -1,0 +1,8 @@
+vedro>=1.15.0
+vedro-allure-reporter>=1.13.0
+playwright>=1.40.0
+jj>=2.14.0
+httpx>=0.27.0
+pydantic>=2.0.0
+mimesis>=18.0.0
+tenacity>=8.2.0
